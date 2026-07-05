@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "ISALY",
+    "slug": "isaly-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "isaly",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0A0A",
+    "splash": {
+      "backgroundColor": "#0A0A0A",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "fr.isaly.app"
+    },
+    "android": {
+      "package": "fr.isaly.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0A"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-font",
+      "expo-notifications",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "ISALY utilise tes photos pour ta photo de profil et tes annonces."
+        }
+      ]
+    ]
+  }
+}
